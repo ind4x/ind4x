@@ -7,6 +7,16 @@
 
 Software Engineering student at **Université Mundiapolis**, specializing in distributed systems, Clean Architecture / DDD, and AI agent orchestration. Seeking a **Final-Year Internship (PFE 2027)**.
 
+![Java](https://img.shields.io/badge/Java-18181B?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-18181B?style=flat-square&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-18181B?style=flat-square&logo=angular&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-18181B?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-18181B?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-18181B?style=flat-square&logo=linux&logoColor=white)
+
 ---
 
 ### GitHub Analytics
