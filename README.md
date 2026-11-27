@@ -78,5 +78,5 @@ Software Engineering student at **Université Mundiapolis**, specializing in dis
 ---
 
 <p align="center">
-  <i>"flew too close — and touched it anyway"</i>
+  <i>"read the source, not the pitch"</i>
 </p>
