@@ -46,12 +46,12 @@ Software Engineering student at **Université Mundiapolis**, specializing in dis
 
 | Laboratory | Domain | Repository |
 | :--- | :--- | :--- |
-| **JAVA-LAB** | Spring Boot Enterprise Architectures | [`spring-boot-portfolio`](https://github.com/ind4x/spring-boot-portfolio) |
-| **ML-LAB** | Predictive Modeling & Analytical Intelligence | [`machine-learning-portfolio`](https://github.com/ind4x/machine-learning-portfolio) |
-| **SI-LAB** | Odoo 17 & BPMN 2.0 Logistics Modeling | [`si-portfolio`](https://github.com/ind4x/si-portfolio) |
-| **IOT-LAB** | Industrial IoT & Secure MQTT/TLS | [`iot-portfolio`](https://github.com/ind4x/iot-portfolio) |
-| **DATA-LAB** | Exploratory Mining & Statistical Validation | [`data-mining-portfolio`](https://github.com/ind4x/data-mining-portfolio) |
-| **BI-LAB** | Business Intelligence & ETL Pipelines | [`bi-etl-portfolio`](https://github.com/ind4x/bi-etl-portfolio) |
+| **JAVA-LAB** | Spring Boot Enterprise Architectures | [`spring-boot-lab`](https://github.com/ind4x/spring-boot-lab) |
+| **ML-LAB** | Predictive Modeling & Analytical Intelligence | [`machine-learning-lab`](https://github.com/ind4x/machine-learning-lab) |
+| **SI-LAB** | Odoo 17 & BPMN 2.0 Logistics Modeling | [`si-lab`](https://github.com/ind4x/si-lab) |
+| **IOT-LAB** | Industrial IoT & Secure MQTT/TLS | [`iot-lab`](https://github.com/ind4x/iot-lab) |
+| **DATA-LAB** | Exploratory Mining & Statistical Validation | [`data-mining-lab`](https://github.com/ind4x/data-mining-lab) |
+| **BI-LAB** | Business Intelligence & ETL Pipelines | [`bi-etl-lab`](https://github.com/ind4x/bi-etl-lab) |
 | **BLOCKCHAIN-LAB** | Cryptographic Primitives & Consensus | [`blockchain-lab`](https://github.com/ind4x/blockchain-lab) |
 | **NLP-LAB** | Vector Space Models & Neural Text Classification | [`nlp-lab`](https://github.com/ind4x/nlp-lab) |
 | **SECURITY-LAB** | Vulnerability Auditing & DevSecOps Hardening | [`security-lab`](https://github.com/ind4x/security-lab) |
