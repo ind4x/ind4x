@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 72" width="820" height="72" role="img" aria-label="HTBS Africa — IS &amp; ERP Engineering Intern">
+  <style>
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace;
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="819" height="71" rx="8" fill="#ffffff" stroke="#111314" stroke-opacity="0.16" stroke-width="1"/>
+  <path d="M 1 8.5 Q 1 1 8.5 1 L 146 1 L 146 71 L 8.5 71 Q 1 71 1 63.5 Z" fill="#b4cdc2" fill-opacity="0.24"/>
+  <line x1="146.5" y1="1" x2="146.5" y2="71" stroke="#111314" stroke-opacity="0.12" stroke-width="1"/>
+
+  <text x="18" y="31" class="mono" font-size="12" font-weight="600" fill="#a36752">Aug–Oct 2025</text>
+  <text x="18" y="50" class="mono" font-size="11" fill="#111314" fill-opacity="0.60">Internship</text>
+
+  <text x="166" y="31" class="mono" font-size="13.5" font-weight="700" fill="#111314">HTBS Africa<tspan font-weight="400" font-size="12" fill="#111314" fill-opacity="0.60" dx="10">IS &amp; ERP Engineering Intern</tspan></text>
+  <text x="166" y="52" class="mono" font-size="11.5" fill="#111314" fill-opacity="0.82">Dolibarr ERP finance &amp; treasury modules · <tspan fill="#a36752" font-weight="600">-40% SQL latency</tspan></text>
+
+  <text x="802" y="31" text-anchor="end" class="mono" font-size="10.5" fill="#a36752">dolibarr-custom-modules ↗</text>
+</svg>

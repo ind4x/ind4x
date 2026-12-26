@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 28" width="820" height="28" role="img" aria-label="labs">
+  <style>
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace;
+    }
+  </style>
+  <text x="2" y="18" class="mono" font-size="12.5" font-weight="600" fill="#b4cdc2">
+    <tspan fill="#a36752">~</tspan><tspan fill="#b4cdc2" fill-opacity="0.45">/$</tspan>
+    <tspan dx="6">labs</tspan>
+  </text>
+  <line x1="78" y1="14.5" x2="745.2" y2="14.5" stroke="#b4cdc2" stroke-opacity="0.15" stroke-width="1"/>
+  <text x="818" y="18" text-anchor="end" class="mono" font-size="11" fill="#b4cdc2" fill-opacity="0.60">09 repos</text>
+</svg>
