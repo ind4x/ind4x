@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 278" width="820" height="278" role="img" aria-label="Youssef Fellah (ind4x) — Software Engineer and Systems Architect">
+  <title>Youssef Fellah (ind4x) — Profile Card</title>
+  <!-- Sanzo Wada Combination 207: Black (#111314), Glaucous Green (#b4cdc2), Sudan Brown (#a36752) -->
+  <style>
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace;
+    }
+    .cursor {
+      animation: blink 1.2s steps(1, end) infinite;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor { animation: none; }
+    }
+  </style>
+
+  <!-- Card frame -->
+  <rect x="0.5" y="0.5" width="819" height="277" rx="10" fill="#ffffff" stroke="#111314" stroke-opacity="0.16" stroke-width="1"/>
+
+  <!-- Top terminal bar -->
+  <path d="M 1 10.5 Q 1 1 10.5 1 L 809.5 1 Q 819 1 819 10.5 L 819 38 L 1 38 Z" fill="#b4cdc2" fill-opacity="0.24"/>
+  <line x1="1" y1="38.5" x2="819" y2="38.5" stroke="#111314" stroke-opacity="0.12" stroke-width="1"/>
+
+  <text x="24" y="24" class="mono" font-size="12" fill="#111314">
+    <tspan fill="#a36752">~</tspan><tspan fill="#111314" fill-opacity="0.45">/$</tspan>
+    <tspan fill="#111314" dx="4">whoami --fetch</tspan>
+  </text>
+  <rect x="163" y="13" width="6.5" height="13.5" fill="#a36752" class="cursor"/>
+
+  <text x="796" y="24" text-anchor="end" class="mono" font-size="11" letter-spacing="0.08em" fill="#111314" fill-opacity="0.55">CASABLANCA · MA</text>
+
+  <!-- Subtle vertical divider between ASCII mark and spec block -->
+  <line x1="296.5" y1="62" x2="296.5" y2="252" stroke="#111314" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- Left column: pure ASCII wordmark (33 cols, crisp uniform spacing) -->
+  <g class="mono" font-size="11.5" fill="#111314">
+    <text xml:space="preserve" x="34" y="120"> _             _  _  _           </text>
+    <text xml:space="preserve" x="34" y="134">(_) _ __    __| || || |   __  __ </text>
+    <text xml:space="preserve" x="34" y="148">| || '_ \  / _` || || |_  \ \/ / </text>
+    <text xml:space="preserve" x="34" y="162">| || | | || (_| ||__   _|  &gt;  &lt;  </text>
+    <text xml:space="preserve" x="34" y="176">|_||_| |_| \__,_|   |_|   /_/\_\ </text>
+  </g>
+
+  <!-- Minimal palette swatch strip (homage to neofetch color blocks) -->
+  <line x1="94" y1="204" x2="202" y2="204" stroke="#a36752" stroke-opacity="0.4" stroke-width="1"/>
+  <rect x="120" y="218" width="14" height="5" rx="1" fill="#a36752"/>
+  <rect x="140" y="218" width="14" height="5" rx="1" fill="#111314"/>
+  <rect x="160" y="218" width="14" height="5" rx="1" fill="#b4cdc2"/>
+
+  <!-- Right column: Profile header -->
+  <text x="322" y="79" class="mono" font-size="16" font-weight="700" fill="#111314">Youssef Fellah</text>
+  <text x="468" y="79" class="mono" font-size="13" fill="#a36752">@ind4x</text>
+  <line x1="322" y1="92" x2="796" y2="92" stroke="#a36752" stroke-opacity="0.45" stroke-width="1"/>
+
+  <!-- Key / Value rows -->
+  <g class="mono" font-size="12.5">
+    <text x="322" y="121" fill="#a36752">role</text>
+    <text x="394" y="121" fill="#111314">Software Engineer &amp; Systems Architect</text>
+
+    <text x="322" y="145" fill="#a36752">edu</text>
+    <text x="394" y="145" fill="#111314">Université Mundiapolis <tspan fill="#111314" fill-opacity="0.58">· Software Engineering</tspan></text>
+
+    <text x="322" y="169" fill="#a36752">status</text>
+    <text x="394" y="169" fill="#111314">Seeking Final-Year Internship <tspan fill="#a36752">(PFE 2027)</tspan></text>
+
+    <text x="322" y="193" fill="#a36752">focus</text>
+    <text x="394" y="193" fill="#111314">Distributed Systems · Clean Arch / DDD · Agentic AI</text>
+
+    <text x="322" y="217" fill="#a36752">stack</text>
+    <text x="394" y="217" fill="#111314">Java / Spring Boot · Python · TypeScript / Angular</text>
+
+    <text x="322" y="241" fill="#a36752">infra</text>
+    <text x="394" y="241" fill="#111314">PostgreSQL · Redis · Docker · AWS · Linux</text>
+  </g>
+</svg>
