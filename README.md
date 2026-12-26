@@ -7,11 +7,29 @@
 </p>
 
 <p align="center">
-  <a href="https://ind4x.github.io">Portfolio</a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://linkedin.com/in/yss-ef">LinkedIn</a>
-  &nbsp;&middot;&nbsp;
-  <a href="mailto:fellahyoussef010@gmail.com">fellahyoussef010@gmail.com</a>
+  <a href="https://ind4x.github.io">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/link-portfolio-light.svg" />
+      <img alt="Portfolio: ind4x.github.io" src="assets/link-portfolio-dark.svg" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://linkedin.com/in/yss-ef">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/link-linkedin-light.svg" />
+      <img alt="LinkedIn: yss-ef" src="assets/link-linkedin-dark.svg" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:fellahyoussef010@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/link-email-light.svg" />
+      <img alt="Email: fellahyoussef010@gmail.com" src="assets/link-email-dark.svg" />
+    </picture>
+  </a>
 </p>
 
 ### Experience
